@@ -1,6 +1,6 @@
 # Kids Piano
 
-One-hand melodies for kids. Sixteen songs with finger numbers, the song text under
+One-hand melodies for kids. Seventeen songs with finger numbers, the song text under
 every row of notes, and a Web Audio piano. Single HTML file, no build step.
 
 - Row of note squares, then its line of text, then the next row.
@@ -15,15 +15,17 @@ every row of notes, and a Web Audio piano. Single HTML file, no build step.
 - Falling snow in the background, skipped under prefers-reduced-motion.
 - Keyboard: `1`-`8` or `A S D F G H J K`, space plays and stops.
 
-Songs: Happy Birthday, Little Snowflake, Jingle Bells, Twinkle Twinkle Little
-Star, Row Row Row Your Boat, Are You Sleeping Brother John, Rain Rain Go Away,
-A Ram Sam Sam, The Wheels on the Bus, Itsy Bitsy Spider, Baa Baa Black Sheep,
-The Muffin Man, Five Little Ducks, Head Shoulders Knees and Toes, Three Blind
-Mice, London Bridge Is Falling Down.
+Songs: Happy Birthday, Little Snowflake, Jingle Bells, We Wish You A Merry
+Christmas, Twinkle Twinkle Little Star, Row Row Row Your Boat, Are You Sleeping
+Brother John, Rain Rain Go Away, A Ram Sam Sam, The Wheels on the Bus, Itsy
+Bitsy Spider, Baa Baa Black Sheep, The Muffin Man, Five Little Ducks, Head
+Shoulders Knees and Toes, Three Blind Mice, London Bridge Is Falling Down.
 
 Melodies were checked against published scores (8notes MIDI, makingmusicfun PDF).
 Little Snowflake is the right hand of a piano tutorial video
 (https://www.youtube.com/watch?v=c84areL8lvM), moved down from D major to C.
 Head Shoulders is simplified: F sharp becomes F and the top D becomes C.
+We Wish You A Merry Christmas stays in G major as on the piano teacher's sheet:
+the black key F sharp, the top D, and its own finger number on every note.
 
 Live: https://i7aket.github.io/kids-piano/
